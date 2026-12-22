@@ -1,132 +1,27 @@
-# Hi, I'm Anjai S 👋
+# Anjai S
 
-### eJPT Certified | Top 2% TryHackMe | CSE Student | Aspiring Penetration Tester
+**VAPT & Application Security | eJPT | ICCA | TryHackMe Top 1%**
 
-📍 Kanyakumari, Tamil Nadu, India
-📧 [anjai0600@gmail.com](mailto:anjai0600@gmail.com)
-🌐 Portfolio: https://anjai-portfolio.vercel.app
-💼 LinkedIn: https://www.linkedin.com/in/anjai-s
-🛠️ GitHub: https://github.com/Anjai7
+Nagercoil, Tamil Nadu, India · [anjai0600@gmail.com](mailto:anjai0600@gmail.com) · [Portfolio](https://anjai-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/anjai-s/) · [TryHackMe](https://tryhackme.com/p/AnjaiS) · [Hack The Box](https://app.hackthebox.com/users/1924437)
 
 ---
 
-## About Me
+### About
 
-I'm a Computer Science and Engineering student with a strong interest in Cybersecurity, Penetration Testing, Linux Administration, and Networking.
+Final-year B.E. CSE student (2027) looking for VAPT and application security roles. I write up lab penetration testing reports, test web and mobile builds as a QA intern, and build mobile features in React Native.
 
-I recently earned the **eLearnSecurity Junior Penetration Tester (eJPT)** certification and actively develop my skills through hands-on labs, Capture The Flag challenges, and security research.
+- **Certifications:** [eJPT (INE Security)](https://www.credential.net/5b29e9d6-6b58-42ae-a595-c2b78398b803) · [ICCA (INE)](https://www.credential.net/acc9626b-de21-44f7-8a33-bfe86b029183)
+- **TryHackMe:** Top 1% · 198+ completed labs
+- **Experience:** QA Engineer Intern @ Dofiq (59 Jira tickets filed, 11+ fixes verified) · Developer @ Byte-Bash Technologies (React Native) · Project Intern @ Darrels AM Labs (Raspberry Pi 5, Hailo-8, ADB)
 
-### Highlights
+### Featured Security Work
 
-* 🛡️ eJPT Certified (INE)
-* 🏆 Ranked in the Top 2% on TryHackMe
-* 🔍 Completed 198+ TryHackMe security labs
-* 🧪 Active on TryHackMe and Hack The Box
-* 🐧 Experienced with Linux systems and administration
-* 💻 Building projects in Cybersecurity, Networking, and Software Development
-* 🎯 Seeking Cybersecurity and Penetration Testing Internship Opportunities
+- **[Pentest Lab Reports & Write-ups](https://github.com/Anjai7/pentest-reports)** — Index of 9 Notion reports and 6 GitHub CTF write-ups covering web exploitation, PCAP analysis, privilege escalation, and CVE-2025-55182.
+- **[Portfolio](https://anjai-portfolio.vercel.app/)** — Selected reports, experience, skills, verified credentials, and downloadable VAPT & AppSec resumes.
 
----
+### Skills
 
-## Cybersecurity Profiles
-
-* TryHackMe: https://tryhackme.com/p/AnjaiS
-* Hack The Box: https://app.hackthebox.com/users/1924437
-
----
-
-## Featured Projects
-
-### Pentest Reports
-
-Collection of penetration testing reports, CTF write-ups, and security documentation.
-
-**Tech:** Penetration Testing, Security Research, Reporting
-
-🔗 https://github.com/Anjai7/pentest-reports
-
----
-
-### Anonymous P2P Chat
-
-Peer-to-peer anonymous chat application using WebRTC.
-
-**Tech:** JavaScript, WebRTC
-
-🔗 https://github.com/Anjai7/Anonymous_p2p_chaT
-
----
-
-### AFTP
-
-Anonymous File Transfer Protocol implementation written in C.
-
-**Tech:** C, Networking
-
-🔗 https://github.com/Anjai7/AFTP
-
----
-
-## Technical Skills
-
-### Security
-
-* Penetration Testing
-* Vulnerability Assessment
-* Web Application Security
-* Enumeration
-* Privilege Escalation
-* Network Security
-
-### Security Tools
-
-* Nmap
-* Burp Suite
-* Metasploit
-* Wireshark
-* Gobuster
-* Hydra
-* Hashcat
-* John the Ripper
-
-### Languages
-
-* Python
-* JavaScript
-* TypeScript
-* C
-* Bash
-
-### Platforms & Operating Systems
-
-* Linux
-* Kali Linux
-* Windows
-* TryHackMe
-* Hack The Box
-
-### Other Technologies
-
-* Git
-* Node.js
-* Networking Fundamentals
-
----
-
-## GitHub Statistics
-
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Anjai7\&theme=github_dark)
-
----
-
-## Current Focus
-
-* Active Directory Security
-* Web Application Penetration Testing
-* Linux Privilege Escalation
-* Vulnerability Assessment
-* Real-World Security Labs
-
----
-
-⭐ Open to Cybersecurity, Penetration Testing, and Security Engineering Internship Opportunities.
+- **Web Security:** OWASP Top 10, SQLi, XSS, IDOR, SSTI, access control, auth & session testing, race conditions, path traversal, file upload
+- **Tools:** Burp Suite, Nmap, sqlmap, FFUF, Gobuster, Metasploit, Wireshark, Hydra, Hashcat
+- **Systems & Network:** Linux (Kali, Ubuntu), Windows, Docker, TCP/IP, DNS, HTTP/S, SMB, SSH, FTP, PCAP analysis, privilege escalation
+- **Code & Workflow:** Python, Bash, JavaScript, TypeScript, React Native, Git, Jira, AWS / Azure / GCP basics
