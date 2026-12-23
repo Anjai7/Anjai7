@@ -8,11 +8,11 @@ Nagercoil, Tamil Nadu, India · [anjai0600@gmail.com](mailto:anjai0600@gmail.com
 
 ### About
 
-Final-year B.E. CSE student (2027) looking for VAPT and application security roles. I write up lab penetration testing reports, test web and mobile builds as a QA intern, and build mobile features in React Native.
+Final-year B.E. CSE student (2027) looking for VAPT and application security roles. I write up lab penetration testing reports, test web and mobile builds as a QA intern, and ship app features part-time using AI-assisted workflows.
 
 - **Certifications:** [eJPT (INE Security)](https://www.credential.net/5b29e9d6-6b58-42ae-a595-c2b78398b803) · [ICCA (INE)](https://www.credential.net/acc9626b-de21-44f7-8a33-bfe86b029183)
 - **TryHackMe:** Top 1% · 198+ completed labs
-- **Experience:** QA Engineer Intern @ Dofiq (59 Jira tickets filed, 11+ fixes verified) · Developer @ Byte-Bash Technologies (React Native) · Project Intern @ Darrels AM Labs (Raspberry Pi 5, Hailo-8, ADB)
+- **Experience:** QA Engineer Intern @ Dofiq (59 Jira tickets filed, 11+ fixes verified) · Developer (Part-time) @ Byte-Bash Technologies (AI-assisted delivery) · Project Intern @ Darrels AM Labs (Raspberry Pi 5, Hailo-8, ADB)
 
 ### Featured Security Work
 
@@ -24,4 +24,4 @@ Final-year B.E. CSE student (2027) looking for VAPT and application security rol
 - **Web Security:** OWASP Top 10, SQLi, XSS, IDOR, SSTI, access control, auth & session testing, race conditions, path traversal, file upload
 - **Tools:** Burp Suite, Nmap, sqlmap, FFUF, Gobuster, Metasploit, Wireshark, Hydra, Hashcat
 - **Systems & Network:** Linux (Kali, Ubuntu), Windows, Docker, TCP/IP, DNS, HTTP/S, SMB, SSH, FTP, PCAP analysis, privilege escalation
-- **Code & Workflow:** Python, Bash, JavaScript, TypeScript, React Native, Git, Jira, AWS / Azure / GCP basics
+- **Code Reading & Workflow:** Python, JavaScript, SQL (code reading & AI-assisted workflows), Bash basics, Git, Jira, AWS / Azure / GCP basics
